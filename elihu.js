@@ -62,3 +62,6 @@ calm.addEventListener('change',run);
 window.elihuDraw=draw;
 draw(false,0);run();
 })();
+
+// Offline-Seite mit Elihu
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(function () {});
